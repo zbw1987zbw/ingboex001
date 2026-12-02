@@ -1871,7 +1871,7 @@ p { margin-bottom: 1rem; }
 
 /* --- Hero Section --- */
 .hero-section {
-  background: url('../images/hero-banner.webp') center center / cover no-repeat;
+  background: url('../images/hero-banner.webp?v=20261202') center center / cover no-repeat;
   color: var(--color-white);
   padding: 120px 0 100px;
   position: relative;
@@ -3330,4 +3330,56 @@ p { margin-bottom: 1rem; }
   .factory-stats {
     grid-template-columns: 1fr;
   }
+}
+
+/* --- Balanced detail layout: match hair-dryer.html image / spec ratio ---
+   On long-spec pages the auto-minimum 1fr track lets the square image grow with
+   the row height (up to 1683px) and squeezes the spec column down to ~281px.
+   Lock the column ratio to 1.63:1 (744px / 456px on desktop) and stop the
+   image from stretching with the row. Applied via the opt-in modifier class
+   only to the long-spec pages: shaver, hair-clipper, hair-clipper-set,
+   electric-precision-trimmer, epilator-and-grooming, hair-straightener,
+   hair-curler, hair-straightening-brush. The global
+   .product-detail-grid rule stays untouched for all other product pages. */
+.product-detail-grid--balanced {
+  grid-template-columns: minmax(0, 1.63fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .product-detail-grid--balanced {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Mobile horizontal-overflow fix (audited 2026-11-30) ---
+   .page-banner combined aspect-ratio:24/5 with min-height:200px; on narrow
+   screens the browser satisfied both by widening the box to 200*24/5 = 960px,
+   making every page scroll horizontally. Drop the ratio below 1024px and let
+   long email addresses wrap. Verified: scrollWidth 960 -> 390 (390px viewport).
+   A later .site-footer .footer-grid rule (higher specificity) also overrode
+   the intended 2-col / 1-col fallbacks, squeezing footer columns to 65px on
+   phones and pushing the address 6px off-screen. Re-assert them below with
+   matching specificity. */
+@media (max-width: 1024px) {
+  .page-banner {
+    aspect-ratio: auto;
+    min-height: 150px;
+  }
+
+  .site-footer .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-footer .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.email-protected {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
