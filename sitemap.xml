@@ -13,7 +13,7 @@
     </url>
     <url>
         <loc>https://ingboex.com/about.html</loc>
-        <lastmod>2026-12-02</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -28,12 +28,6 @@
         <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://ingboex.com/article.html</loc>
-        <lastmod>2026-12-02</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.6</priority>
     </url>
     <url>
         <loc>https://ingboex.com/faq.html</loc>
@@ -108,5 +102,79 @@
         <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
+    </url>
+
+    <!-- Article Pages -->
+    <url>
+        <loc>https://ingboex.com/news/titanium-plate-hair-straighteners-curlers.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/bldc-hair-dryer-technology-guide.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/hair-clipper-manufacturer-china.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/personal-care-appliance-market-trends-2025.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/oem-vs-odm-manufacturing.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/electric-shaver-waterproof-ratings-ipx.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/lithium-battery-safety-personal-care-appliances.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/negative-ion-technology-hair-dryers.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/ceramic-vs-titanium-plates.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/custom-packaging-design-personal-care-appliances.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/ce-certification-personal-care-products.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://ingboex.com/news/amazon-fba-personal-care-appliances.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
     </url>
 </urlset>
